@@ -1,0 +1,128 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    background-color: #3D715A;
+}
+
+h1, h2, h3{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400px;
+    line-height: 1.2;
+}
+
+h1{
+    font-size: 50px;
+}
+
+h2{
+    font-size: 36px;
+}
+
+h3{
+    font-size: 24px;
+}
+
+p{
+    color: white;
+    text-justify: auto;
+    font-size: 30px;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+/* wrapper*/
+.wrapper{
+    width: min(1200, 100% - 16px);
+    margin-inline: auto;
+}
+
+.headder{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul a:hover, nav ul a:link{
+    color: rgb(255, 0, 0);
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+}
+
+.intro{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 10px;
+  border: 5px solid #ccc;
+  width: 220px;
+}
+
+div.gallery-item:hover {
+  border: 2px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/* main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} */
+/* 
+image-top{
+    position: relative;
+    top: 40px;
+    left: 40px;
+} */
+
+
+footer{
+    position: absolute;
+    top: 42px;
+    left: 0px;
+}

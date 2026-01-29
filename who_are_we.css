@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    background-color: #3D715A;
+}
+
+h1, h2, h3{
+    color: white;
+    font-size: 150px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 400px;
+    line-height: 1.2;
+}
+
+h1{
+    font-size: 100px;
+}
+
+h2{
+    font-size: 36px;
+}
+
+h3{
+    font-size: 24px;
+}
+
+p{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 75px;
+}
+
+ul, ol{
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit
+}
+
+/* wrapper*/
+.wrapper{
+    width: min(1200, 100% - 16px);
+    margin-inline: auto;
+}
+
+
+/*meet the team*/
+
+/* Three columns side by side */
+.column {
+  float: right;
+  width: 20.0%;
+  margin-bottom: 16px;
+  padding: 100px;
+}
+
+/* Display the columns below each other instead of side by side on small screens */
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+
+/* Add some shadows to create a card effect */
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Some left and right padding inside the container */
+.container {
+  padding: 0 16px;
+}
+
+/* Clear floats */
+.container::after, .row::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.title {
+    font-size: 50px;
+  color: grey;
+}
+
+.info {
+    font-size: 25px;
+  color: rgb(255, 255, 255);
+}
+
+.button {
+  border: none;
+  outline: 0;
+  display: inline-block;
+  padding: 8px;
+  color: white;
+  background-color: #000;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.button:hover {
+  background-color: #555;
+}
+/*meet the team*/
+
+
+.headder{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+}
+
+nav ul{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul a:hover, nav ul a:link{
+    color: rgb(255, 0, 0);
+}
+
+
+main{
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+}
+
+.gallery-img{
+    display: flex;
+}
+
+.gallery-img > *{
+    flex-grow: 1;
+    width: auto;
+    height: 200px;
+    object-fit: cover;
+}
+
+.intro{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+}
+/* main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+} */
+/* 
+image-top{
+    position: relative;
+    top: 40px;
+    left: 40px;
+} */
+
+
+footer{
+    position: absolute;
+    top: 50px;
+    left: 0px;
+}
